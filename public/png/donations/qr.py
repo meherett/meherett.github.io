@@ -99,7 +99,7 @@ def verify(img: Image.Image, expected: str) -> None:
 
 os.makedirs(OUT, exist_ok=True)
 for name, data, fn in (
-    ("bitcoin.png", f"bitcoin:{BTC_ADDRESS}", bitcoin_logo),
+    ("bitcoin.png", BTC_ADDRESS, bitcoin_logo),
     ("evm.png", EVM_ADDRESS, ethereum_logo),
 ):
     verify(make(data, fn, os.path.join(OUT, name)), data)
